@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D12"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/titleText"
+        android:text="Telugu Speech"
+        android:textColor="#9A9AA6"
+        android:textSize="14sp"
+        android:letterSpacing="0.04"
+        android:gravity="center"
+        android:padding="10dp"
+        android:layout_gravity="center_horizontal"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <ScrollView
+        android:id="@+id/transcriptScroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingTop="24dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top">
+
+            <TextView
+                android:id="@+id/transcriptText"
+                android:text=""
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                android:lineSpacingMultiplier="1.2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/partialText"
+                android:text=""
+                android:textColor="#7C7C8A"
+                android:textStyle="italic"
+                android:textSize="24sp"
+                android:lineSpacingMultiplier="1.2"
+                android:paddingTop="2dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/statusText"
+        android:text="Loading…"
+        android:textColor="#6C6C78"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:paddingBottom="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="170dp">
+
+        <com.teluguasr.app.WaveformView
+            android:id="@+id/waveformView"
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:layout_gravity="center" />
+
+        <ImageButton
+            android:id="@+id/micButton"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_mic"
+            android:backgroundTint="#7C5CFF"
+            android:src="@drawable/ic_mic"
+            android:scaleType="center"
+            android:contentDescription="Record"
+            android:elevation="8dp" />
+    </FrameLayout>
+
+</LinearLayout>

@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded / generated model weights (fetched by scripts/prepare_models.py — NOT redistributed)
+models/
+*.nemo
+
+# Android build artifacts
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+android-app/.idea/
+android-app/captures/
+*.iml
+
+# Gated / generated app assets (populated by scripts/prepare_models.py)
+android-app/app/src/main/assets/encoder*.onnx*
+android-app/app/src/main/assets/ctc_decoder*.onnx*
+android-app/app/src/main/assets/preprocessor.ts
+android-app/app/src/main/assets/te_vocab.json
+android-app/app/src/main/assets/te_mask_indices.json
+android-app/app/src/main/assets/campplus.onnx
+android-app/app/src/main/assets/test_clip.wav
+
+# Secrets / local junk
+.env
+*.mp4
+.DS_Store
+
+# Audio clips (may contain real voices)
+*.wav
